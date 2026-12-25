@@ -14,7 +14,7 @@ A customer-support agent for a fictional skin clinic, **Bloom Aesthetics Clinic*
 ## Setup
 
 ```bash
-git clone https://github.com/Prabhkaur18/closira-ai-workflow.git
+git clone https://github.com/Mridul-0052/closira-ai-workflow.git
 cd closira-ai-workflow
 pip install -r requirements.txt
 export GEMINI_API_KEY="your-key"      # Windows: set GEMINI_API_KEY=your-key
